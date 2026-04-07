@@ -18,11 +18,11 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@cosmwasm/ts-codegen": "^0.24.0",
+    "@cosmwasm/ts-codegen": "^1.14.0",
     "@terra-money/terra.js": "^3.1.5",
     "chai": "^4.3.4",
     "dotenv": "^12.0.4",
     "jmes": "^1.2.1",
-    "mocha": "^9.2.0"
+    "mocha": "^11.7.5"
   }
 }
