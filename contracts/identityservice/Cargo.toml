@@ -30,7 +30,7 @@ tests = ["library", "cw-multi-test"]
 # """
 
 [dependencies]
-cosmwasm-std = "1.0.0"
+cosmwasm-std = "1.5.11"
 cw-multi-test = { git = "https://github.com/blockheist/cw-multi-test.git", branch = "supply_query_workaround", version = "0.16.5", optional = true}
 cosmwasm-storage = "1.0.0"
 cw-storage-plus = "0.16.0"
